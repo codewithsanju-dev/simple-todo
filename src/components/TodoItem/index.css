@@ -1,0 +1,24 @@
+/* Write your CSS here */
+
+.ti-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.ti-title {
+  color: #000000;
+  font-size: 16px;
+}
+
+.ti-delete-btn {
+  color: #ff0b37;
+  border: 1px solid #ff0b37;
+  background-color: transparent;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  outline: none;
+}
